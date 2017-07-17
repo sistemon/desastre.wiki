@@ -1,0 +1,3 @@
+PARSE ERROR; CALL NOT IDENTIFY ('CAMPO') .....
+
+SOLUCION: jasdojasdja
